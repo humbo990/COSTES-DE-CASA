@@ -1,0 +1,12 @@
+CUENTAS DE CASA - cómo ponerla en vuestros móviles
+
+1. Sube esta carpeta entera a un alojamiento gratuito con HTTPS
+   (Netlify Drop: arrastra la carpeta en https://app.netlify.com/drop,
+   o GitHub Pages). Crea una cuenta gratuita para que el enlace no caduque.
+2. Abre el enlace en el móvil:
+   - iPhone: Safari > Compartir > "Añadir a pantalla de inicio".
+   - Android: Chrome > menú > "Instalar aplicación".
+3. Ábrela una vez con internet. A partir de ahí funciona sin conexión.
+
+Los datos se guardan en cada teléfono. Usad Ajustes > Copia de seguridad
+para guardarlos o pasarlos de un móvil a otro.
